@@ -1,16 +1,19 @@
-### Ces badges indiquent le rôle de l’IA dans un projet
+### These badges indicate the role of AI in a project
 
-Contenu entièrement humain : [![NO AI USED](https://raw.githubusercontent.com/louis-heraut/ai-label-badge/main/ai-label_badge-no-ai-used.svg)](https://ai-label.org/)<br>
+Fully human content: [![NO AI USED](https://raw.githubusercontent.com/louis-heraut/ai-label-badge/main/ai-label_badge-no-ai-used.svg)](https://ai-label.org/)<br>
+
 ```
 [![NO AI USED](https://raw.githubusercontent.com/louis-heraut/ai-label-badge/main/ai-label_badge-no-ai-used.svg)](https://ai-label.org/)
 ```
 
-Contenu assisté par IA : [![ASSISTED BY AI](https://raw.githubusercontent.com/louis-heraut/ai-label-badge/main/ai-label_badge-assisted-by-ai.svg)](https://ai-label.org/)<br>
+AI-assisted content: [![ASSISTED BY AI](https://raw.githubusercontent.com/louis-heraut/ai-label-badge/main/ai-label_badge-assisted-by-ai.svg)](https://ai-label.org/)<br>
+
 ```
 [![ASSISTED BY AI](https://raw.githubusercontent.com/louis-heraut/ai-label-badge/main/ai-label_badge-assisted-by-ai.svg)](https://ai-label.org/)
 ```
 
-Contenu principalement généré par IA : [![MADE WITH AI](https://raw.githubusercontent.com/louis-heraut/ai-label-badge/main/ai-label_badge-made-with-ai.svg)](https://ai-label.org/)<br>
+Mostly AI-generated content: [![MADE WITH AI](https://raw.githubusercontent.com/louis-heraut/ai-label-badge/main/ai-label_badge-made-with-ai.svg)](https://ai-label.org/)<br>
+
 ```
 [![MADE WITH AI](https://raw.githubusercontent.com/louis-heraut/ai-label-badge/main/ai-label_badge-made-with-ai.svg)](https://ai-label.org/)
 ```
